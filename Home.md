@@ -1,0 +1,50 @@
+**Git commands:**
+
+1. Clone git hub repo
+> git clone 'repo-url'
+
+
+If its asks user name and password for clone then execute the below 2 commands 
+
+>git config --global user.email "sai@gmail"
+
+>git config --global user.name "name"
+
+2. check status of staged, un-staged and un-tracked files.
+
+> git status
+
+Staged Files: The files which are added for commit.
+
+Un-Staged Files: The files which are modified but not added for commit.
+
+Un-tracked files: Newly created files.
+
+
+the below 3-7 steps are in order wise to push the changes to the branch.
+
+3. To save in local
+
+> git stash
+
+4. To take latest code which others did code commits
+
+> git pull
+
+5. To add files to the staging area (stash)
+
+> git add .
+
+> git add <file-name>
+
+6. To commit code to the git repo
+
+> git commit -m 'commit message'
+
+7. To push the changes to the git branch
+
+> git push
+
+8. To remove file from repo
+
+> gt rm
