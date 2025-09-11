@@ -26,7 +26,7 @@ Un-tracked files: Newly created files.
 
 the below 3-7 steps are in order wise to push the changes to the branch.
 
-3. To save in local
+3. To save the partial code as temporary 
 
 > git stash
 
@@ -40,7 +40,7 @@ the below 3-7 steps are in order wise to push the changes to the branch.
 
 > git add <file-name>
 
-6. To commit code to the git repo
+6. To commit code in local
 
 > git commit -m 'commit message'
 
@@ -51,3 +51,7 @@ the below 3-7 steps are in order wise to push the changes to the branch.
 8. To remove file from repo
 
 > gt rm
+
+9. To add file
+
+> touch Demo.java
