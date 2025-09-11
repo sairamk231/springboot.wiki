@@ -1,7 +1,10 @@
 **Git commands:**
 
 1. Clone git hub repo
-> git clone 'repo-url'
+> git clone 'repo-url'(By default It clones default branch either master or main branch)
+
+To clone particular branch
+>git clone -b feature <repo-url>
 
 
 If its asks user name and password for clone then execute the below 2 commands 
