@@ -26,6 +26,10 @@ Un-tracked files: Newly created files.
 
 the below 3-7 steps are in order wise to push the changes to the branch.
 
+10. to initialize git repo (to add .git folder in local)
+
+> git init
+
 3. To save the partial code as temporary 
 
 > git stash
@@ -55,3 +59,22 @@ the below 3-7 steps are in order wise to push the changes to the branch.
 9. To add file
 
 > touch Demo.java
+
+10 To create branch from master
+
+> git branch -M main
+
+11. to move code from main to master 
+
+> git remote add origin 'git url'
+
+> git push -u origin master
+
+12. to restore the from staging area
+
+> git restore --staged . (OR) git restore --staged (file name)
+
+13. To check history commits
+
+> git log
+
