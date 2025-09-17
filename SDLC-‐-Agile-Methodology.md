@@ -17,7 +17,6 @@ when project is small and budget is fixed.
 SDLC defines the process of creating high quality software project.
 
 There are 6 stages:
-
 1. Requirement analysis.
 2. Planning.
 3. Software Design or Architectural Design.
