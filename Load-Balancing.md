@@ -1,0 +1,3 @@
+let's say so many users accessing my application, all these users sending request to my application and I have only one server and the request time takes more and burden will increase to the server. If we deploy our application in single server then that single is responsible to handle all the request
+
+if too many requests comes at a time then burden will increase on server. If burden increased server may not handle, request processing will take more time, users need to wait for response, server might crash and we will loose customers and business
