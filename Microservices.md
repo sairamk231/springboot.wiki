@@ -51,3 +51,18 @@ API Gateway:
 * Using Filter we can validate the request(security)
 * Routers are used to forward the request
 
+**API Gateway**: It will act as a front controller for all the apis in the appn
+in side gateway we have	**1. Filter:** performs some validations on the request like headers, headers values and token
+			**2. routing:** used to decide which request should go to which service in the back end
+
+**Interservie communication**: one api wants to communicate with another api is called intersevice communication as both are register with service registry for this we have to use fien client to achieve intersevice communication. we may use url but it will change in future. so we have to use the service name so it will go to that service and finds the url.
+
+**service registry**: used to register all the back end services in our appn. It maintains the records like name of the service, urls of the service. It acts as a clients for service
+
+**admin server:** It manages and monitor the appn actuator end points at one common place. It is not from sb directly, it is from codecentric. our backend apis acts as a client for admin server
+
+**zipkin server**: It is used for distributed log tracing. several backend apis will execute to complete one request processing and how much time taken for each api execution for one request processing. those all traced by zipkin server.
+
+
+**External communication:** the service provide by the third party, if we want to use this then we have to use RestTemplate/WebClient
+
