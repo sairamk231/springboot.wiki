@@ -30,5 +30,7 @@ Note: if redis server is down for 2 hrs, continuously requests are coming. try b
 
 -> using circuit breaker we can execute fallback logic when there is a failure in main logic
 
-if main logic continuously fails 5 times 
+if main logic continuously fails 5 times then execute fallback logic for next 15mins or 30 mins or any
+
+after 15 mins try to execute main logic for 5 requests, if it successful then execute main logic otherwise execute only fallback logic for next 15mins
 
